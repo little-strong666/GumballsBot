@@ -39,7 +39,7 @@
 | 安卓模拟器 | MuMu 模拟器，推荐 1080×1920 竖屏全屏 | https://mumu.163.com/ |
 | 不思议迷宫 | 游戏官网 / 下载 | https://game.leiting.com/list/gumballs/home |
 | bot.sj | Bot.js 下载（脚本运行环境） | https://botjs.org/download |
-| js 脚本 | 本脚本在 WorkBuddy 资料库中的原件 | https://www.workbuddy.cn/space/d/Lr77ohloWyJ782A6Qj1k8L |
+| js 脚本 | 本仓库中的 `gumballs_outer_intel.js` | https://github.com/little-strong666/GumballsBot/blob/main/gumballs_outer_intel.js |
 
 ## 情报系统说明链接
 
