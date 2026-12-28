@@ -1,6 +1,57 @@
 # GumballsBot
 
-《不思议迷宫》外域情报自动化脚本归档，源文件为 `gumballs_outer_intel.js`（来自 WorkBuddy 资料库）。
+《不思议迷宫》外域情报自动消耗脚本归档，源文件为 `gumballs_outer_intel.js`（来自 WorkBuddy 资料库）。脚本通过 Bot.js 的 OCR 与无障碍点击，自动在外域卡尔斯营地兑换并消耗初级/中级/高级情报，支持绝密情报筛选、事件奖励偏好与资源不足保护。
+
+## 视频教程
+
+- **[不思议迷宫 · 外域情报自动消耗教程](https://b23.tv/1lW4bDT)**（B 站视频，BV1FMS3z3Eki，2026-12-26）：完整配置与运行演示
+- **[不思议迷宫 · 外域情报自动消耗](https://b23.tv/FLYi7Yg)**（B 站图文动态，UP 主「小强_无敌」）：效果展示与工具下载汇总
+
+## 使用说明
+
+以下说明整理自脚本内置配置页与源码注释，与上方教程配套使用。
+
+### 1. 运行环境与权限
+
+- 运行环境：Bot.js Pro（Rhino 引擎），游戏包名 `com.leiting.gumballs.leiting`
+- 权限：开启 Bot.js 无障碍服务、悬浮窗与后台运行，并加入电池优化白名单；系统「默认数字助理」选择 Bot.js（用于截屏）。首次启动弹出屏幕捕获授权框时点「允许 / 开始」
+- 分辨率：支持 16:9 竖屏（1080×1920 / 720×1280 等比缩放）与高屏（如 1080×2340，顶部 HUD 下移、底部 HUD 贴底、中部纵向拉伸分段适配）。所有坐标按 1080×1920 基准标定并运行时自动缩放；建议关闭刘海/挖孔遮挡与底部虚拟按键，使用模拟器或云手机全屏运行
+
+### 2. 启动前的游戏状态
+
+- **唯一硬性要求**：舰队 1（奥鲁维）驻守任意星系的 X 编号星球（如 `生态星-X73` / `X91`，处于驻守状态、不要征收）。脚本全程绝不撤回舰队 1；若舰队 1 为 FREE 或驻守的不是 X 星球，前置检查会中断并打印原因，不改动任何游戏状态
+- 舰队 2（卡纳斯）、舰队 3（游荡者）、舰队 4（深渊）无需预先空闲：脚本在开始刷情报前会自动等待回港或从星图将其召回
+- 支持任意阶段启动：游戏未打开、开始界面、加载中、金币弹窗、迷宫中、主城、外域星图均可直接启动；脚本会自动冷启动游戏、点「开始游戏」/「确定」、在迷宫便签点「暂时离开」、在主城点「外域」进入星图
+
+### 3. 配置与运行
+
+1. 在 Bot.js 中导入 `gumballs_outer_intel.js`，启动后先打开配置页
+2. 按需设置：情报等级多选（初级/中级/高级）、刷绝密模式与速刷开关、是否优先限定奖励、奖励优先级排序（加速器 / 能源 / 星币）、事件强制选择；配置自动保存到 `gumballs_outer_intel_cfg_v1`，下次启动自动回填
+3. 点击「确认并开始执行」后启动游戏并进入主循环
+4. 执行顺序：初级 → 中级 → 高级循环；进入营地兑换情报，按事件偏好选择奖励；五个卷轴全部失效后等待游戏自动刷新（**绝不点击手动「刷新」按钮**，避免消耗钻石）
+5. 绝密（粉色）卷轴：先只读 OCR 查看详情并分类——探索类兑换后放弃、战斗类与商店类正常完成；勾选了绝密目标任务时，刷出目标即保留卷轴并停止该等级，所有目标达成后自动停止
+6. 异常处理：OCR 捕获到「瓦斯不足 / 铀矿不足 / 电力不足 / 遗迹碎片不足 / 克隆体不足」等资源不足提示时，立即保存现场截图并终止脚本，不重试
+
+## 相关工具链接
+
+| 工具 | 说明 | 链接 |
+|---|---|---|
+| 安卓模拟器 | MuMu 模拟器，推荐 1080×1920 竖屏全屏 | https://mumu.163.com/ |
+| 不思议迷宫 | 游戏官网 / 下载 | https://game.leiting.com/list/gumballs/home |
+| bot.sj | Bot.js 下载（脚本运行环境） | https://botjs.org/download |
+| js 脚本 | 本脚本在 WorkBuddy 资料库中的原件 | https://www.workbuddy.cn/space/d/Lr77ohloWyJ782A6Qj1k8L |
+
+## 情报系统说明链接
+
+来自微信公众号「不思议懒人攻略」专栏 **[一篇玩转情报](http://mp.weixin.qq.com/mp/homepage?__biz=MzU4MDQwMTk1Mw==&hid=5&sn=e7f2ef4a0caa307fd37c91aebed66617&scene=18#wechat_redirect)**：
+
+- [情报系统简介](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100000304&idx=1&sn=e6313c3678b40b251df221b57f4ffb69&scene=19#wechat_redirect)
+- [情报奖励 - 初级情报](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100000255&idx=1&sn=b0cdc769838677023b134a6a7af3811a&scene=19#wechat_redirect)
+- [情报奖励 - 中级情报](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=2247502540&idx=1&sn=f48d7f4f0984452f7ad6f04d2aeecaeb&scene=19#wechat_redirect)
+- [情报奖励 - 高级情报](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100000617&idx=1&sn=fd72e7891fb1c3bf9b62cafd774a1ba5&scene=19#wechat_redirect)
+- [情报奖励 - 伊甸加速器收益分析](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100000719&idx=1&sn=c9a7a2033cd0f96f49ea016347c3c1cf&scene=19#wechat_redirect)
+- [情报奖励 - 能源收益分析](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=2247502546&idx=1&sn=3555b2294822d2c9a93cd951016e486f&scene=19#wechat_redirect)
+- [情报奖励 - 整体收益分析（偏星币）](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100014908&idx=1&sn=d329ec041cd7faff986e17ca2424904b&scene=19#wechat_redirect)
 
 ## 使用条款
 
