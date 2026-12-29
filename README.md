@@ -41,17 +41,19 @@
 | bot.sj | Bot.js 下载（脚本运行环境） | https://botjs.org/download |
 | js 脚本 | 本仓库中的 `gumballs_outer_intel.js` | https://github.com/little-strong666/GumballsBot/blob/main/gumballs_outer_intel.js |
 
-## 情报系统说明链接
+## 情报系统说明
 
-来自微信公众号「不思议懒人攻略」专栏 **[一篇玩转情报](http://mp.weixin.qq.com/mp/homepage?__biz=MzU4MDQwMTk1Mw==&hid=5&sn=e7f2ef4a0caa307fd37c91aebed66617&scene=18#wechat_redirect)**：
+**整理汇总**：[docs/INTEL_GUIDE.md](docs/INTEL_GUIDE.md) —— 将下列 7 篇微信公众号文章的内容整理为 Markdown 表格，含情报碎片与会员规则、神秘商人商品、特殊情报奖励、初/中/高级情报全事件奖励，以及加速器 / 能源 / 整体收益分析。
 
-- [情报系统简介](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100000304&idx=1&sn=e6313c3678b40b251df221b57f4ffb69&scene=19#wechat_redirect)
-- [情报奖励 - 初级情报](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100000255&idx=1&sn=b0cdc769838677023b134a6a7af3811a&scene=19#wechat_redirect)
-- [情报奖励 - 中级情报](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=2247502540&idx=1&sn=f48d7f4f0984452f7ad6f04d2aeecaeb&scene=19#wechat_redirect)
-- [情报奖励 - 高级情报](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100000617&idx=1&sn=fd72e7891fb1c3bf9b62cafd774a1ba5&scene=19#wechat_redirect)
-- [情报奖励 - 伊甸加速器收益分析](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100000719&idx=1&sn=c9a7a2033cd0f96f49ea016347c3c1cf&scene=19#wechat_redirect)
-- [情报奖励 - 能源收益分析](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=2247502546&idx=1&sn=3555b2294822d2c9a93cd951016e486f&scene=19#wechat_redirect)
-- [情报奖励 - 整体收益分析（偏星币）](http://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100014908&idx=1&sn=d329ec041cd7faff986e17ca2424904b&scene=19#wechat_redirect)
+原始文章来自微信公众号「不思议懒人攻略」专栏 **[一篇玩转情报](http://mp.weixin.qq.com/mp/homepage?__biz=MzU4MDQwMTk1Mw==&hid=5&sn=e7f2ef4a0caa307fd37c91aebed66617&scene=18#wechat_redirect)**：
+
+- [情报系统简介](https://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100000304&idx=1&sn=e6313c3678b40b251df221b57f4ffb69&scene=19#wechat_redirect)
+- [情报奖励 - 初级情报](https://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100000255&idx=1&sn=b0cdc769838677023b134a6a7af3811a&scene=19#wechat_redirect)
+- [情报奖励 - 中级情报](https://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=2247502540&idx=1&sn=f48d7f4f0984452f7ad6f04d2aeecaeb&scene=19#wechat_redirect)
+- [情报奖励 - 高级情报](https://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100000617&idx=1&sn=fd72e7891fb1c3bf9b62cafd774a1ba5&scene=19#wechat_redirect)
+- [情报奖励 - 伊甸加速器收益分析](https://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100000719&idx=1&sn=c9a7a2033cd0f96f49ea016347c3c1cf&scene=19#wechat_redirect)
+- [情报奖励 - 能源收益分析](https://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=2247502546&idx=1&sn=3555b2294822d2c9a93cd951016e486f&scene=19#wechat_redirect)
+- [情报奖励 - 整体收益分析（偏星币）](https://mp.weixin.qq.com/s?__biz=MzU4MDQwMTk1Mw%3D%3D&mid=100014908&idx=1&sn=d329ec041cd7faff986e17ca2424904b&scene=19#wechat_redirect)
 
 ## 使用条款
 
